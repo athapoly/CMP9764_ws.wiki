@@ -17,16 +17,11 @@ If you are working on your own machine (and not in the university lab), you will
 * **Download:** [code.visualstudio.com](https://code.visualstudio.com/)
 * **Extensions:** To bridge your local machine with the Docker container, you **must** install the **Dev Containers** extension from the VS Code Marketplace and the Github extension as well
 
-## 3. Clone the Workspace
-Once your tools are installed, you need to download the source code for this module.
+## 3. Copy the template repository
+Once your tools are installed, you need to copy the module's repository. In order to do so, you need to have a GitHub account.
 
-1.  Open your terminal or command prompt.
-2.  Navigate to your preferred working directory.
-3.  Clone the repository:
-    ```bash
-    git clone [https://github.com/athapoly/CMP9764_ws.git](https://github.com/athapoly/CMP9764_ws.git)
-    ```
-4.  **Follow the Repo Instructions:** Navigate to the [CMP9764_ws Repository](https://github.com/athapoly/CMP9764_ws) and follow the specific steps in the `README.md` to build and launch the container.
+1.  Create a GitHub account (if you do not already have).
+2.  Follow instructions [here](https://github.com/athapoly/CMP9764_ws.git): 
 
 ---
 
