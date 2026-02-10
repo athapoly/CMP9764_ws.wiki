@@ -21,7 +21,7 @@ If you are working on your own machine (and not in the university lab), you will
 Once your tools are installed, you need to copy the module's repository. In order to do so, you need to have a GitHub account.
 
 1.  Create a GitHub account (if you do not already have).
-2.  Follow instructions [here](https://github.com/athapoly/CMP9764_ws.git): 
+2.  Follow instructions [here](https://github.com/athapoly/CMP9764_ws.git)
 
 ---
 
@@ -32,14 +32,10 @@ To ensure that your graphics forwarding and ROS 2 environment are functioning co
 
 ### Steps to Run the Test:
 1.  Open your workspace in **VS Code**.
-2.  Reopen the folder in the **Dev Container** (click the green icon in the bottom-left corner).
-3.  In the integrated terminal, source the ROS Humble environment:
+2.  Open a terminal 
+3.  Launch the Panda robot move group demo:
     ```bash
-    source /opt/ros/humble/setup.bash
-    ```
-4.  Launch the Panda robot move group demo:
-    ```bash
-    ros2 launch moveit_resources_panda_moveit_config demo.launch.py
+    ros2 launch moveit2_tutorials demo.launch.py
     ```
 
 **Success Criteria:**
