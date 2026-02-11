@@ -44,4 +44,4 @@ To ensure that your graphics forwarding and ROS 2 environment are functioning co
 * Clicking **"Plan and Execute"** in the Motion Planning tab should animate the robot.
 
 ---
-**Next Step:** Once your setup is verified, you can proceed to ****.
+**Next Step:** Once your setup is verified, you can proceed to Workshop 2.
