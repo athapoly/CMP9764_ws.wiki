@@ -11,12 +11,16 @@ This page describes how to create a **custom robotic arm** using URDF/Xacro, and
 
 Follow the ROS tutorial on how to [create a package](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html) 
 
+For this workshop you can create a package with the required dependencies typing:
+
+```ros2 pkg create --build-type ament_cmake my_robot_description --dependencies urdf xacro robot_state_publisher```
+
 Create a _urdf_ folder within which you will create the urdf file of the robot
 
 Organize your package so ROS tools can find models and launch files:
 
 ```bash
-my_arm_description/
+my_robot_description/
 ├── CMakeLists.txt
 ├── package.xml
 ├── urdf/
