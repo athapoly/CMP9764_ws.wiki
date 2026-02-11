@@ -1,10 +1,9 @@
 # Custom Robotic Arm URDF + RViz & Gazebo
 
-This page describes how to create a **custom robotic arm** using URDF/Xacro, visualize it in **RViz**, and spawn it in **Gazebo** simulation. It assumes you are using **ROS 2** and a modern Gazebo / Ignition distribution.
+This page describes how to create a **custom robotic arm** using URDF/Xacro, and visualize it in **RViz**. It assumes you are using **ROS 2** and a modern Gazebo / Ignition distribution.
 
 > For step‑by‑step code examples, see:
-> - [URDF tutorials (ROS 2)](https://docs.ros.org/en/humble/Tutorials/Intermediate/URDF.html)
-> - [Using a URDF in Gazebo (ROS 2)](https://docs.ros.org/en/humble/Tutorials/Intermediate/URDF/Using-a-URDF-in-Gazebo.html)
+> - [URDF tutorials (ROS 2)](https://docs.ros.org/en/humble/Tutorials/Intermediate/URDF/URDF-Main.html)
 
 ---
 
