@@ -8,5 +8,5 @@ Always save your work before leaving/turning off lab PCs. You can do so through 
 ## Workshops
 * [[Workshop 1: Getting Started]]
 * [[Workshop 2: Building Robotic Manipulators with URDF]]
-* [[Workshop 3: Creating Moveit Configuration Package]]
+* [Workshop 3: Creating Moveit Configuration Package](https://github.com/athapoly/CMP9764_ws/wiki/Workshop-3:-Creating-Moveit-Configuraion)
 
