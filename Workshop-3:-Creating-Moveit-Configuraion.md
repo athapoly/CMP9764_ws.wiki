@@ -54,3 +54,93 @@ source install/setup.bash
 
 The `check_urdf` command-line tool in ROS 2 validates the syntax and structure of a URDF file, ensuring it parses correctly as a robot model. It checks for proper link/joint connections and XML formatting. Use it by running `check_urdf <filename>.urdf` in the terminal to identify errors before loading the mode
 
+# B. Create a MoveIt Configuration package for a custom robot
+
+## B1. Robot URDF
+
+If you have developed your own robot, use its  URDF otherwise copy the following example of simple pendulum at the urdf folder of the previously generated ` my_robot_description` package. Don't forget to build and source.
+
+```XML
+<?xml version="1.0"?>
+<robot name="simple_pendulum">
+
+  <link name="world"/>
+
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <box size="0.1 0.1 0.1"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.1 0.1 0.1"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="1.0"/>
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001"/>
+    </inertial>
+  </link>
+
+  <joint name="world_to_base" type="fixed">
+    <parent link="world"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 1.0" rpy="0 0 0"/>
+  </joint>
+
+  <link name="arm">
+    <visual>
+      <origin xyz="0 0 -0.25" rpy="0 0 0"/>
+      <geometry>
+        <cylinder length="0.5" radius="0.02"/>
+      </geometry>
+      <material name="white">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.25" rpy="0 0 0"/>
+      <geometry>
+        <cylinder length="0.5" radius="0.02"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 -0.25" rpy="0 0 0"/>
+      <mass value="0.5"/>
+      <inertia ixx="0.01" ixy="0" ixz="0" iyy="0.01" iyz="0" izz="0.001"/>
+    </inertial>
+  </link>
+
+  <joint name="pivot_joint" type="revolute">
+    <parent link="base_link"/>
+    <child link="arm"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/> <limit lower="-1.57" upper="1.57" effort="10.0" velocity="1.0"/>
+  </joint>
+
+  <link name="tool_tip"/>
+
+  <joint name="tool_joint" type="fixed">
+    <parent link="arm"/>
+    <child link="tool_tip"/>
+    <origin xyz="0 0 -0.5" rpy="0 0 0"/>
+  </joint>
+
+</robot>
+
+```
+
+## B2. MoveIt Setup Assistant
+
+Follow the tutorial [here](https://moveit.picknik.ai/main/doc/examples/setup_assistant/setup_assistant_tutorial.html#moveit-setup-assistant). This will create a MoveIt package (`mybot_moveit_config`) for you own custom robot that contains Planning Algorithms and Inverse Kinematics Solvers
+
+Once done (build and source) run:
+```
+ros2 launch panda_moveit_config demo.launch.py
+```
+
+
