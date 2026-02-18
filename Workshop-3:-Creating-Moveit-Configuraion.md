@@ -143,4 +143,7 @@ Once done (build and source) run:
 ros2 launch panda_moveit_config demo.launch.py
 ```
 
+## B3. Forward and Inverse Kinematics services
+
+With `ros2 service list` you should be able to see the `\compute_fk` and `\compute_ik` services that are used to calculate Forward and Inverse Kinematics. Try to call the services based on the info [here](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Services/Understanding-ROS2-Services.html) 
 
