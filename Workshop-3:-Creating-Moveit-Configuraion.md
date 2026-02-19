@@ -140,7 +140,7 @@ Follow the tutorial [here](https://moveit.picknik.ai/main/doc/examples/setup_ass
 
 Once done (build and source) run:
 ```
-ros2 launch panda_moveit_config demo.launch.py
+ros2 launch myrobot_moveit_config demo.launch.py
 ```
 
 ## B3. Forward and Inverse Kinematics services
