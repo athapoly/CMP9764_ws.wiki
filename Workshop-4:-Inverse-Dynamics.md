@@ -95,3 +95,7 @@ Build the Package, back in your workspace root:
 colcon build --packages-select pinocchio_dynamics
 source install/setup.bash
 ```
+
+## Further Notes
+* If your URDF uses package:// paths for meshes, Pinocchio needs to know where those packages are. You can pass a list of paths to `pin.buildModelFromUrdf(urdf_path, package_dirs)`.
+* You can find the Pinocchio documentation [here](https://gepettoweb.laas.fr/doc/stack-of-tasks/pinocchio/devel/doxygen-html/index.html)
